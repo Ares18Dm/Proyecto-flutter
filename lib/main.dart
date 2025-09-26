@@ -1,0 +1,19 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_application_1/Home.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: "Ejemplo No 1",
+      debugShowCheckedModeBanner: false,
+      home: const Home(),
+    );
+  }
+}
